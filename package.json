@@ -1,0 +1,39 @@
+{
+  "name": "koma-film-studio",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "build": "tsc --noEmit && vite build && node scripts/offline.mjs",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "description": "Local-first photographic film editor",
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "lucide-react": "^1.85.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^9.39.5",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vite": "^7.3.0",
+    "vitest": "^4.1.12"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
